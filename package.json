@@ -8,11 +8,11 @@
     "node": ">=26.13.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.10",
     "prettier": "3.10.1",
     "ts-node": "10.9.2",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "fast-glob": "^3.3.3",
