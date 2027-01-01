@@ -48,7 +48,8 @@ jobs:
         run: corepack enable
 
       - name: Set up npm for staged publishing
-        run: npm install -g "npm@${NPM_VERSION}"
+        # Bootstrap the exact npm CLI version used for staged publishing.
+        run: npm install -g "npm@${NPM_VERSION}" # arbitre ignore=adhoc-packages
 
       - name: Check npm staged publishing support
         run: |
