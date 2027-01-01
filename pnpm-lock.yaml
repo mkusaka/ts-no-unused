@@ -192,8 +192,8 @@ importers:
         specifier: ^14.1.0
         version: 14.1.0
       ts-morph:
-        specifier: ^29.1.0
-        version: 29.1.0
+        specifier: ^29.1.1
+        version: 29.1.1
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -794,8 +794,8 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  ts-morph@29.1.0:
-    resolution: {integrity: sha512-RZzXwnYyWvrgAkuDwom7zz6WsSjzY3/P6kw5cAhhl8efMpsKvC0DMZ4KgKJj2oWVmsIvCDGjrsfFPKNntm1zYg==}
+  ts-morph@29.1.1:
+    resolution: {integrity: sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==}
 
   ts-node@10.9.2:
     resolution: {integrity: sha512-f0FFpIdcHgn8zcPSbf1dRevwt047YMnaiJM3u2w2RewrB+fob/zePZcrOyQoLMMO7aBIddLcQIEK5dYjkLnGrQ==}
@@ -1340,7 +1340,7 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  ts-morph@29.1.0:
+  ts-morph@29.1.1:
     dependencies:
       '@ts-morph/common': 0.30.0
       code-block-writer: 13.0.3
